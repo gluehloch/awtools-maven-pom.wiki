@@ -1,1 +1,0 @@
-My new default for Maven 3.x yeah.
