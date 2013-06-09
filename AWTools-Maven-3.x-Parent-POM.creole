@@ -1,8 +1,7 @@
-
 = Release Notes =
 
 == Version 24 ==
-* Maven SCM plugin version 1.8.1
+* Update to Maven SCM plugin version 1.8.1
 
 == Version 23 ==
 
