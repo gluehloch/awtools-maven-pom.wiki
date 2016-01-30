@@ -1,10 +1,14 @@
 = Release Notes =
 
+== Version 27 (under construction) ==
+* Java 8
+
+== Version 26 ==
+* Removed the distribution management.
+
+== Version 25 ==
+* Updated Maven site plugin 3.2 to 3.3.
+
 == Version 24 ==
 * Update to Maven SCM plugin version 1.8.1
 
-== Version 23 ==
-
-== Version 22 ==
-
-== Version 21 ==
